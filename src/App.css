@@ -1,0 +1,33 @@
+/* :root {
+  font-family: sans-serif
+}
+
+.list {
+  display: flex; 
+  justify-content: center;
+}
+
+.card {
+  background-color: lightgrey; 
+  width: 200px; 
+  padding: 10px;
+  margin: 5px; 
+  text-align: center;
+  font-size: 35pt; 
+  border-radius: 15px;
+} */
+
+.cardSurat:hover {
+  background-color: grey;
+  cursor: pointer;
+}
+
+/* .subtitle {
+  font-size: 20px;
+} */
+
+@font-face {
+  font-family: 'arab';
+  src: url('https://static-cdn.tarteel.ai/qul/fonts/nastaleeq/Hanafi/normal-v4.2.2/with-waqf-lazmi/font.ttf') format('truetype');
+  font-display: swap;
+}
